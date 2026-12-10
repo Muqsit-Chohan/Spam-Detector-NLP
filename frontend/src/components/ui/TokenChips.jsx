@@ -12,7 +12,7 @@ export default function TokenChips({ tokens }) {
       {tokens.map((token, i) => (
         <motion.li
           key={i}
-          className="rounded-full bg-mist px-3 py-1 text-sm"
+          className="rounded-full border border-ink/10 bg-ink/[0.05] px-3 py-1 text-sm"
           variants={{ hidden: { opacity: 0, scale: 0.8 }, show: { opacity: 1, scale: 1 } }}
         >
           {token}

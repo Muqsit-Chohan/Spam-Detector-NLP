@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 export default function SpamMeter({ spamProb }) {
   return (
     <div className="mt-6">
-      <div className="relative h-3 rounded-full" style={{ background: "linear-gradient(90deg, #2f9e6e, #dfe6d6 50%, #d6336c)" }}>
+      <div className="relative h-3 rounded-full" style={{ background: "linear-gradient(90deg, var(--color-safe), rgba(255,255,255,.15) 50%, var(--color-spam))" }}>
         <motion.div
           className="absolute -top-1.5 size-6 rounded-full border-4 border-ink bg-paper shadow"
           style={{ x: "-50%" }}

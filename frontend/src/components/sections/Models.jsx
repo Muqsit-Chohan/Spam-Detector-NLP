@@ -3,7 +3,7 @@ import { MODELS } from "../../data/models";
 import SectionHeading from "../ui/SectionHeading";
 
 const METRICS = [
-  { key: "accuracy", label: "Accuracy", color: "bg-ink" },
+  { key: "accuracy", label: "Accuracy", color: "bg-cyan-300" },
   { key: "f1", label: "F1 score for spam", color: "bg-spam" },
 ];
 
@@ -17,7 +17,7 @@ export default function Models() {
 
       <div className="mt-10 grid gap-8 md:grid-cols-3">
         {MODELS.map((model) => (
-          <div key={model.name}>
+          <div key={model.name} className="rounded-2xl border border-white/10 bg-paper p-5">
             <h3 className="font-semibold">{model.name}</h3>
             {METRICS.map((metric) => (
               <div key={metric.key} className="mt-4">

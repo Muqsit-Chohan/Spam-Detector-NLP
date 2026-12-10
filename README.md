@@ -1,4 +1,4 @@
-# SMS Spam Detector
+# Scano
 
 Check whether an SMS message is likely to be spam. The detector analyzes the message and shows a spam probability along with words that influenced its result.
 

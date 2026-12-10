@@ -1,6 +1,6 @@
 // Edit this file with your own details. Navbar, footer and hero read from here.
 export const PROJECT = {
-  name: "Spam Detector",
+  name: "Scano",
   course: "Natural Language Processing",
   instructor: "Ma'am Mahnoor",
   members: [
