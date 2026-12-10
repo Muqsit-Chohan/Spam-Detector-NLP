@@ -4,10 +4,10 @@ export const PROJECT = {
   course: "Natural Language Processing",
   instructor: "Ma'am Mahnoor",
   members: [
-    { name: "Member one name", roll: "Roll no." },
-    { name: "Member two name", roll: "Roll no." },
+    { name: "Abdul Muqsit", roll: "BSE-23S-120." },
+    { name: "Syed Aun Ali", roll: "BSE-23S-124." },
   ],
-  repoUrl: "https://github.com/your-username/spam-detector-nlp",
+  repoUrl: "https://github.com/Muqsit-Chohan/Spam-Detector-NLP.git",
 };
 
 export const NAV_LINKS = [

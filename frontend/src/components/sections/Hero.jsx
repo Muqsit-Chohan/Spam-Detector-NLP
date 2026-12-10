@@ -18,15 +18,7 @@ export default function Hero() {
       <div className="hero-glow hero-glow-violet" aria-hidden="true" />
 
       <div className="relative z-10 mx-auto flex max-w-5xl flex-col items-center text-center">
-        <motion.div
-          className="hero-badge inline-flex items-center gap-2 rounded-full border px-4 py-2 text-xs font-semibold tracking-wide shadow-[inset_0_1px_0_rgba(255,255,255,.08)]"
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45 }}
-        >
-          <span className="size-2 rounded-full bg-cyan-300 shadow-[0_0_14px_rgba(103,232,249,.9)]" />
-          A smarter way to spot spam
-        </motion.div>
+      
 
         <motion.h1
           className="mt-7 max-w-4xl font-display text-5xl font-bold leading-[0.98] tracking-[-0.045em] sm:text-6xl md:text-7xl lg:text-[5.5rem]"

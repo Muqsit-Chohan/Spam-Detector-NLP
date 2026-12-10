@@ -23,7 +23,10 @@ export default function Navbar({ theme, onToggleTheme }) {
           <span className="flex size-10 items-center justify-center rounded-xl bg-white p-1.5 shadow-sm">
             <img src={scanoIcon} alt="" className="size-full object-contain" />
           </span>
-          {PROJECT.name}
+          <span>
+            {PROJECT.name.slice(0, -1)}
+            <span className="brand-o">{PROJECT.name.slice(-1)}</span>
+          </span>
         </a>
 
         <ul className={`hidden items-center gap-1 rounded-full border p-1 md:flex ${isDark ? "border-white/10 bg-white/[0.04]" : "border-ink/10 bg-ink/[0.03]"}`}>

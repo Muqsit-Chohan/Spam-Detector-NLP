@@ -25,7 +25,15 @@ export default function Footer() {
         </div>
       </div>
       <p className="border-t border-white/10 py-5 text-center text-sm text-white/60">
-        Dataset: SMS Spam Collection (UCI Machine Learning Repository)
+        Dataset:{" "}
+        <a
+          href="https://www.kaggle.com/datasets/uciml/sms-spam-collection-dataset?resource=download"
+          target="_blank"
+          rel="noreferrer"
+          className="underline underline-offset-4 transition hover:text-white"
+        >
+          SMS Spam Collection on Kaggle
+        </a>
       </p>
     </footer>
   );

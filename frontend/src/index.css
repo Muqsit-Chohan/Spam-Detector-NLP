@@ -28,6 +28,8 @@
   --result-loading-background: linear-gradient(135deg, rgba(34, 211, 238, .1), rgba(99, 102, 241, .1), #101827);
   --footer-background: #060912;
   --nav-highlight: rgba(255, 255, 255, .2);
+  --brand-o-color: #38bdf8;
+  --brand-o-glow: rgba(56, 189, 248, .42);
 }
 
 :root[data-theme="light"] {
@@ -53,9 +55,20 @@
   --result-loading-background: linear-gradient(135deg, #e9eef3, #e1eaf1 65%, #e4e6f4);
   --footer-background: #16212e;
   --nav-highlight: rgba(255, 255, 255, .9);
+  --brand-o-color: #2563eb;
+  --brand-o-glow: rgba(37, 99, 235, .2);
 }
 
 body { background: var(--color-mist); color: var(--color-ink); font-family: var(--font-body); }
+
+.brand-o {
+  display: inline-block;
+  color: var(--brand-o-color);
+  font-size: 1.35em;
+  line-height: .75;
+  text-shadow: 0 0 16px var(--brand-o-glow);
+  transition: color .25s ease, text-shadow .25s ease;
+}
 
 .hero-modern {
   min-height: min(900px, calc(100svh - 4.5rem));
