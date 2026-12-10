@@ -10,7 +10,7 @@ import { useSpamCheck } from "./hooks/useSpamCheck";
 
 export default function App() {
   const [text, setText] = useState("");
-  const [theme, setTheme] = useState(() => localStorage.getItem("spam-detector-theme") === "light" ? "light" : "dark");
+  const [theme, setTheme] = useState(() => localStorage.getItem("spam-detector-theme") === "dark" ? "dark" : "light");
   const { status, result, check, reset } = useSpamCheck();
 
   useEffect(() => {

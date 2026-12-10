@@ -9,10 +9,10 @@ from flask_cors import CORS
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT / "src"))
-from preprocessing import clean_text  # your own preprocessing function (returns a cleaned string)
+from preprocessing import clean_text  
 
 app = Flask(__name__)
-CORS(app)  # allow the React dev server (localhost:5173) to call this API
+CORS(app)  
 
 model = joblib.load(ROOT / "models" / "spam_model.pkl")
 vectorizer = joblib.load(ROOT / "models" / "tfidf_vectorizer.pkl")
