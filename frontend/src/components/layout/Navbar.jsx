@@ -17,8 +17,8 @@ export default function Navbar({ theme, onToggleTheme }) {
   }, []);
 
   return (
-    <header className="sticky top-0 z-40 px-4 pt-3">
-      <nav className={`liquid-nav mx-auto flex max-w-6xl items-center justify-between rounded-2xl border px-4 py-3 transition-all duration-300 md:px-6 ${isDark ? (scrolled ? "border-white/15 bg-[#101827]/90 shadow-[0_12px_35px_-24px_rgba(0,0,0,0.9)] backdrop-blur-2xl" : "border-white/10 bg-[#101827]/65 backdrop-blur-xl") : (scrolled ? "border-ink/15 bg-[#e2e9ef]/90 shadow-[0_12px_35px_-24px_rgba(22,33,46,0.25)] backdrop-blur-2xl" : "border-ink/10 bg-[#e2e9ef]/75 backdrop-blur-xl")}`}>
+    <header className="sticky top-0 z-40 -mb-[4.75rem] px-4 pt-3">
+      <nav className={`liquid-nav mx-auto flex max-w-6xl items-center justify-between rounded-2xl border px-4 py-3 backdrop-blur-xl transition-all duration-300 md:px-6 ${isDark ? "border-white/10 bg-white/[0.04]" : "border-ink/10 bg-white/[0.22]"}`}>
         <a href="#top" className="flex items-center gap-2 font-display text-lg font-bold">
           <span className="flex size-10 items-center justify-center rounded-xl bg-white p-1.5 shadow-sm">
             <img src={scanoIcon} alt="" className="size-full object-contain" />
@@ -29,17 +29,17 @@ export default function Navbar({ theme, onToggleTheme }) {
           </span>
         </a>
 
-        <ul className={`hidden items-center gap-1 rounded-full border p-1 md:flex ${isDark ? "border-white/10 bg-white/[0.04]" : "border-ink/10 bg-ink/[0.03]"}`}>
+        <ul className={`hidden items-center gap-1 rounded-full border p-1 md:flex ${isDark ? "border-white/10 bg-white/[0.3]" : "border-ink/10 bg-ink/[0.3]"}`}>
           {NAV_LINKS.map((link) => (
             <li key={link.href}>
-              <a href={link.href} className={`nav-link block rounded-full px-4 py-2 text-sm font-medium text-slate transition duration-200 hover:text-ink hover:shadow-sm ${isDark ? "hover:bg-white/[0.08]" : "hover:bg-ink/[0.06]"}`}>{link.label}</a>
+              <a href={link.href} className={`nav-link block rounded-full px-4 py-2 text-sm font-medium transition duration-200 hover:text-ink hover:shadow-sm ${isDark ? "text-white hover:bg-white/[0.1]" : "text-ink hover:bg-ink/[0.1]"}`}>{link.label}</a>
             </li>
           ))}
           <li>
             <button
               type="button"
               onClick={onToggleTheme}
-              className={`rounded-full p-2 text-slate transition ${isDark ? "hover:bg-white/10" : "hover:bg-ink/5"}`}
+              className={`rounded-full p-2 transition ${isDark ? "text-white hover:bg-white/10" : "text-ink hover:bg-ink/5"}`}
               aria-label={`Switch to ${isDark ? "light" : "dark"} theme`}
               aria-pressed={!isDark}
               title={`Switch to ${isDark ? "light" : "dark"} theme`}
@@ -58,13 +58,13 @@ export default function Navbar({ theme, onToggleTheme }) {
           <button
             type="button"
             onClick={onToggleTheme}
-            className={`rounded-full p-2 text-slate transition ${isDark ? "hover:bg-white/10" : "hover:bg-ink/5"}`}
+            className={`rounded-full p-2 transition ${isDark ? "text-white hover:bg-white/10" : "text-ink hover:bg-ink/5"}`}
             aria-label={`Switch to ${isDark ? "light" : "dark"} theme`}
             aria-pressed={!isDark}
           >
             {isDark ? <Sun className="size-5" /> : <Moon className="size-5" />}
           </button>
-          <button className={`rounded-full p-2 transition md:hidden ${isDark ? "hover:bg-white/10" : "hover:bg-ink/5"}`} onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}>
+          <button className={`rounded-full p-2 transition md:hidden ${isDark ? "text-white hover:bg-white/10" : "text-ink hover:bg-ink/5"}`} onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open}>
             {open ? <X /> : <Menu />}
           </button>
         </div>

@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <section
       id="top"
-      className="hero-modern relative isolate overflow-hidden px-5 pb-36 pt-16 md:px-8 md:pb-40 md:pt-20"
+      className="hero-modern relative isolate overflow-hidden px-5 pb-36 pt-[8.75rem] md:px-8 md:pb-40 md:pt-[9.75rem]"
       style={{
         backgroundColor: "var(--hero-background-color)",
         backgroundImage: "var(--hero-background-image)",
