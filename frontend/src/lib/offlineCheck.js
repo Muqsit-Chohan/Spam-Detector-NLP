@@ -1,4 +1,4 @@
-// Rough keyword check, used only when the Flask server is not running.
+
 const SPAM_WORDS = ["free", "win", "won", "winner", "prize", "claim", "urgent", "cash", "click", "offer", "congratulations", "reply", "pin", "limited", "bonus", "loan", "verify"];
 const STOPWORDS = ["the", "a", "an", "is", "are", "to", "of", "and", "you", "your", "we", "at", "with", "now", "still", "this"];
 

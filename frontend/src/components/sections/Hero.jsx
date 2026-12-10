@@ -67,9 +67,9 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5 }}
         >
-          <span className="inline-flex items-center gap-2"><Zap className="size-3.5 text-cyan-300" /> Fast analysis</span>
-          <span className="inline-flex items-center gap-2"><Check className="size-3.5 text-cyan-300" /> Word-by-word clues</span>
-          <span className="inline-flex items-center gap-2"><LockKeyhole className="size-3.5 text-cyan-300" /> Nothing stored</span>
+          <span className="inline-flex items-center gap-2"><Zap className="hero-feature-icon size-3.5" /> Fast analysis</span>
+          <span className="inline-flex items-center gap-2"><Check className="hero-feature-icon size-3.5" /> Word-by-word clues</span>
+          <span className="inline-flex items-center gap-2"><LockKeyhole className="hero-feature-icon size-3.5" /> Nothing stored</span>
         </motion.div>
       </div>
 

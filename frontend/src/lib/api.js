@@ -1,6 +1,4 @@
 import { offlineCheck } from "./offlineCheck";
-
-// Flask server address (see backend/api/app.py)
 export const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 
 export async function checkMessage(message) {
