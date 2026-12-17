@@ -37,7 +37,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.16 }}
         >
-          Paste a suspicious SMS or email. See how likely it is to be spam—and which words gave it away.
+          Paste a suspicious SMS or email. See how likely it is to be spam and which words gave it away.
         </motion.p>
 
         <motion.div
